@@ -1,1 +1,1 @@
-Welcome to the journal-athuduku wiki!
+Welcome to the Ashok's Journal wiki
