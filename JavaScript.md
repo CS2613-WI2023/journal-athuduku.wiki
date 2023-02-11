@@ -111,12 +111,12 @@ object
 ```
 
 # [Functions](https://eloquentjavascript.net/03_functions.html)
-A function is a block of code which only runs when it is called.
+A function is a block of code that only runs when it is called.
 You can pass data, known as parameters, into a function.
 A function can return data as a result.
 
 ### Creating a Function
-In JavaScript a function is defined by the keyword **function**.
+In JavaScript, a function is defined by the keyword **function**.
 It's also similar to the method in other programming languages.
 
 There are three ways to define a function:
@@ -124,7 +124,7 @@ There are three ways to define a function:
 1. Using the **function** keyword:
 ```javascript
 function first_function(){
-  console.log('Hello this function is called');
+  console.log('Hello this function is called);
 }
 first_function() // calling function
 ```
@@ -132,7 +132,7 @@ first_function() // calling function
 2. Using the **variable** and **function** keyword:
 ```javascript
 const first_function = function(){
-  console.log('Hello this function is called');
+  console.log('Hello this function is called);
 }
 first_function() // calling function
 ```
@@ -140,7 +140,7 @@ first_function() // calling function
 3. Using the **variable** with **arrow** function:
 ```javascript
 const first_function = () => {
-  console.log('Hello this function is called');
+  console.log('Hello this function is called);
 }
 first_function() // calling function
 ```
@@ -192,7 +192,7 @@ list.sort();
 console.log(list); // prints [1,2,3,4,5]
 ``` 
 
-6. **slice()** - Selects a part of an array, and returns sliced version of that array.
+6. **slice()** - Selects a part of an array, and returns a sliced version of that array.
 ```javascript
 let elements = [1,2,3];
 console.log(elements.slice(0,2)); // prints [1,2]
@@ -360,5 +360,34 @@ const fs = require("fs");
 fs.open("file.txt","w",(err,file)=>{
   if(err) throw err;
   console.log(file);
+})
+```
+
+### Writing into the File
+The method **fs.writeFile()** is used to write the content to the file. If the file doesn't exist in the given path, then it will create a new one. 
+<br/>
+<br/>
+The syntax for writing the content to a file is that:
+```javascript
+const fs = require("fs");
+const data = "This data will be written into the file".
+
+fs.writeFile("file.txt",data,(err)=>{
+  if(err) throw err;
+  console.log("The data has been written!");
+})
+```
+
+### Reading from the File
+The method **fs.readFile()** is used to read the content from a file. It will throw an error if the file doesn’t exist in the given path. 
+<br/>
+<br/>
+The syntax for reading the contents from a file is that:
+```javascript
+const fs = require("fs");
+
+fs.readFile("file.txt",(err,data)=>{
+  if(err) throw err;
+  console.log(data.toString());
 })
 ```
