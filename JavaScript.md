@@ -2,7 +2,7 @@
 JavaScript is a lightweight, high-level, general-purpose programming language. Python is dynamically-typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and first-class functional programming. It's most well-known as a scripting language for Web pages.
 
 <p align="center">
-  <img height="250px" width="auto" src="https://sujeitoprogramador.com/wp-content/uploads/2019/08/jsjsjs.png">
+  <a href="https://www.geekboots.com/story/importance-of-javascript-in-web-development" target="_blank" cursor="pointer"><img height="250px" width="auto" src="https://sujeitoprogramador.com/wp-content/uploads/2019/08/jsjsjs.png"></a>
 </p>
 
 
@@ -205,7 +205,16 @@ A Class is like an object constructor or a "blueprint" for creating objects.
 
 ### Creating a Class
 In JavaScript, the class is defined by the keyword **class** and have always a method name **constructor()** in it for assigning the data values to the class.
-<br/>Example:
+<br/>
+#### Syntax
+```javascript
+class ClassName{
+  constructor(){
+    <body>
+  }
+}
+```
+For example, we can create a class called **Animal** which can have variables name and age, and has some getter and setter methods.
 ```javascript
 class Animal{
   constructor(name,age){
@@ -237,6 +246,7 @@ let animalCat = new Animal("Cat",4);
 console.log(animalDog.getName()); // prints Dog
 console.log(animalCat.getAge()); // prints 4
 ```
+**Note:** Getter and Setter are the methods that can help to access and manipulate the data inside the class after creating an object of that class.
 
 The **constructor()** is a built-in function it is always called whenever we create an object instance for the class. So this class has a constructor which can set values inside the class and can be accessed easily by the functions. 
 <br/>
@@ -267,6 +277,7 @@ class Animal{
   }
 }
 ```
+
 #### Child Class
 To create a class that inherits the functionality from another class, just write the **extends** keyword for the child class.
 
@@ -288,3 +299,20 @@ class Dog extends Animal:
 }
 ```
 **Note:** By using the **super()** function, it can be used to call parent constructor, variables, methods, and also functions. We do not have to use the name of the parent element to call the methods, constructor, and variables, it will be automatically inherited from the parent class.
+
+# [Jest Testing](https://zetcode.com/javascript/jest/)
+
+### About
+Unit testing is a method for testing software that looks at the smallest testable pieces of code, called units, which are tested for correct operation. By doing testing, we can verify that each part of the code, including helper functions that may not be exposed to the user, works correctly and as intended. 
+<br/>
+<br/>
+The **expect** function gives us to validate the function work properly or not. There are different thing to evaluate the result and expected, such as **toBe**, **toBeFalsy**, or **toEqual**. 
+
+#### Setting Up
+
+
+#### Syntax
+```javascript
+
+
+
