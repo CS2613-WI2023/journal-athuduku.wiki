@@ -325,7 +325,8 @@ Then, we have to install Jest module.
 >>> $ npm i axios
 ```
 
-#### Syntax
+### Syntax
+The syntax for testing the program by Jest module. is that:
 ```javascript
 test("adding",()=>{
   expect((1+2).toBe(5));
@@ -334,7 +335,7 @@ test("adding",()=>{
 // console test passed
 ```
 
-# [Handling Files](https://geekflare.com/handling-files-in-javascript/)
+# [Handling Files](https://www.tutorialspoint.com/how-to-read-and-write-a-file-using-javascript)
 ### About
 To handle different types of files, it has different sets of rules and syntax. This file handling helps to create, read, write, update, and delete.
 <br/>
@@ -391,3 +392,20 @@ fs.readFile("file.txt",(err,data)=>{
   console.log(data.toString());
 })
 ```
+
+### Closing File
+When we are done performing operations on the file, we need to properly close the file.
+<br/>
+Closing a file will free up the resources that were tied to the file. It is done using the **fs.close()** method in JavaScript. For example,
+```javascript
+# open a file
+const fs = require("fs");
+
+let opened = fs.openSync("file.txt");
+
+fs.close(opened,(err)=>{
+  if(err){ console.log(err); }
+  else { console.log("file has been closed"); }
+})
+```
+
