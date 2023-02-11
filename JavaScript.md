@@ -27,12 +27,12 @@ while(<boolean expression>){
   <statement>
 }
  ```
-**Note:** It is mainly used if we don’t know how many times we should run this or until it has not met the Boolean expression.
+**Note:** It is mainly used if we don’t know how often we should run this or until it has not met the Boolean expression.
  
-2. The general form of a For loop in python. For the semantics, it keeps on running inside the statement until the Boolean expression is False.
+2. The general form of a **FOR** loop in python. For the semantics, it keeps running inside the statement until the Boolean expression is False.
 
 ```javascript
-for(int i=0;i<10;i++){
+for(let i=0;i<10;i++){
   <statement>
 }
  ```
@@ -65,18 +65,18 @@ var z = 'James'
 There are different data types available in JavaScript such as:
 1. Text Type - **string**
 2. Numeric Types - **number**
-3. Object Types - **list, dictionary**
+3. Object Types - **array, dictionary**
 4. Boolean Type - **boolean**
 5. Undefine Type - **undefined**
 6. Null Type - **null**
 
 ```javascript
-# 1. Text Type
+// 1. Text Type
 >>> let x = 'h1';
 >>> console.log(typeof(x));
 string
 
-# 2. Numeric Types
+// 2. Numeric Types
 >>> var x = 42;
 >>> console.log(typeof(x));
 number
@@ -84,7 +84,7 @@ number
 >>> console.log(typeof(y));
 number
 
-# 3. Object Types
+// 3. Object Types
 >>> let x = [1,2,3,4];
 >>> console.log(typeof(x))
 object
@@ -92,7 +92,7 @@ object
 >>> console.log(typeof(x));
 object
 
-# 4. Boolean Types
+// 4. Boolean Types
 >>> let x = False;
 >>> console.log(typeof(x));
 boolean
@@ -102,7 +102,7 @@ boolean
 >>> console.log(typeof(x));
 undefined
 
-# 6. Undefined Type
+// 6. Undefined Type
 >>> let x = null;
 >>> console.log(x);
 null
@@ -121,36 +121,90 @@ It's also similar to the method in other programming languages.
 
 There are three ways to define a function:
 
-1. Using the function keyword:
+1. Using the **function** keyword:
 ```javascript
 function first_function(){
   console.log('Hello this function is called');
 }
-first_function() # calling function
+first_function() // calling function
 ```
 
-2. Using the variable and function keyword:
+2. Using the **variable** and **function** keyword:
 ```javascript
 const first_function = function(){
   console.log('Hello this function is called');
 }
-first_function() # calling function
+first_function() // calling function
 ```
 
-3. Using the variable with arrow function:
+3. Using the **variable** with **arrow** function:
 ```javascript
 const first_function = () => {
   console.log('Hello this function is called');
 }
-first_function() # calling function
+first_function() // calling function
 ```
+
+# [Arrays](https://www.w3schools.com/jsref/jsref_obj_array.asp)
+The array is used to store multiple items in a single variable.
+The array is one of 3 built-in data types objects in JavaScript used to store collections of data types such as Object, Array (List), and Function.
+<br/>
+<br/>
+Lists are created using square brackets:
+```javascript
+let nameList = ['James','Trish','Opel'];
+console.log(nameList); // prints ['James','Trish','Opel']
+```
+### Methods in Array
+Some methods in the array can be useful when accessing and manipulating the data easier than doing it manually. Some of them are length, push(), pop(), shift() etc..
+
+1. **length** - Length methods return the no of data in the list.
+```javascript 
+let nameList = ['James','Trish','Opel'];
+console.log(nameList.length); // prints 3
+```
+
+2. **push()** - Add the data to the end of the list, and returns new length.
+```javascript 
+let num = [1,2,3,4]
+num.push(5)
+console.log(num) // prints 5
+```
+
+3. **pop()** - Remove the data from the end of the list, and returns the removed data.
+```javascript 
+let list = ['front','middle','end'];
+console.log(list.pop()); // prints 'end'
+console.log(list); // prints ['front','middle']
+``` 
+
+4. **shift()** - Removes the first element in the array, and return the removed data.
+```javascript 
+let list = [5,4,3,2,1];
+console.log(list.shift()); // prints 5
+console.log(list); // prints [4,3,2,1]
+``` 
+
+5. **sort()** - Sorts the element of an array.
+```javascript 
+let list = [5,4,3,2,1];
+list.sort();
+console.log(list); // prints [1,2,3,4,5]
+``` 
+
+6. **slice()** - Selects a part of an array, and returns sliced version of that array.
+```javascript
+let elements = [1,2,3];
+console.log(elements.slice(0,2)); // prints [1,2]
+```
+
 # [Classes and Objects](https://eloquentjavascript.net/06_object.html)
 JavaScript is an object-oriented programming language.
 Almost everything in JavaScript is an object, with its properties and methods.
 A Class is like an object constructor or a "blueprint" for creating objects.
 
 ### Creating a Class
-In python, the class is defined by the keyword **class** and have always a method name **constructor()** in it for assigning the data values to the class.
+In JavaScript, the class is defined by the keyword **class** and have always a method name **constructor()** in it for assigning the data values to the class.
 <br/>Example:
 ```javascript
 class Animal{
@@ -158,6 +212,41 @@ class Animal{
     this.name = name;
     this.age = age;
   }
+
+  // getter
+  get getName(){
+    return this.name;
+  }
+  get getAge(){
+    return this.age;
+  }
+
+  // setter
+  set setName(nameIn){
+    this.name = nameIn;
+  }
+  set setAge(ageIn){
+    this.age = ageIn;
+  }
 }
 
+// creating object for the class
+let animalDog = new Animal("Dog",6);
+let animalCat = new Animal("Cat",4);
+
+console.log(animalDog.getName()); // prints Dog
+console.log(animalCat.getAge()); // prints 4
+```
+
+The **constructor()** is a built-in function it is always called whenever we create an object instance for the class. So this class has a constructor which can set values inside the class and can be accessed easily by the functions. 
+<br/>
+The **this** keyword is used to represent an instance of the given class which means that only the attributes and methods present inside the class can be accessible.
+
+### Inheriting a Class
+Inheritance allows us to define a class that inherits all the methods and properties from another class.
+<br/>
+<br/>
+**Parent class** is the class being inherited from, also called base class.
+<br/>
+**Child class** is the class that inherits from another class, also called derived class.
 
