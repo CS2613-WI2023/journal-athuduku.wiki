@@ -306,13 +306,29 @@ class Dog extends Animal:
 Unit testing is a method for testing software that looks at the smallest testable pieces of code, called units, which are tested for correct operation. By doing testing, we can verify that each part of the code, including helper functions that may not be exposed to the user, works correctly and as intended. 
 <br/>
 <br/>
-The **expect** function gives us to validate the function work properly or not. There are different thing to evaluate the result and expected, such as **toBe**, **toBeFalsy**, or **toEqual**. 
+The **expect** function gives us to validate the function work properly or not. There are different things to evaluate the result and expected, such as **toBe**, **toBeFalsy**, or **toEqual**. 
 
-#### Setting Up
-
+### Setting Up
+Before we test the program, we have to start downloading the module Jest using the Node application.
+<br/><br/>
+First, we need to install Jest.
+```javascript
+>>> $ npm init -y
+```
+Then, we need to initiate a new Node application.
+```javascript
+>>> $ npm i --dev jest
+```
+Then, we have to install Jest module.
+```javascript
+>>> $ npm i -g jsonserver
+>>> $ npm i axios
+```
 
 #### Syntax
 ```javascript
+
+```
 
 
 
