@@ -250,3 +250,41 @@ Inheritance allows us to define a class that inherits all the methods and proper
 <br/>
 **Child class** is the class that inherits from another class, also called derived class.
 
+#### Parent Class
+Any class can be a parent class, so the syntax is the same as creating any other class:
+```javascript
+class Animal{
+ constructor(name,age){
+   this.name = name;
+   this.age = age;
+  }
+}
+```
+#### Child Class
+To create a class that inherits the functionality from another class, just write the **extends** keyword for the child class.
+
+#### syntax
+```javascript
+class childClass extends ParentClass{
+  <body>
+}
+```
+
+
+```javascript
+// Dog Class
+class Dog extends Animal{
+  constructor(self,name,age){
+   super(name,age);
+   this.speak = "Bow Bow!";
+  }
+}
+
+// Cat Class
+class Dog extends Animal:
+  constructor(self,name,age){
+   super(name);
+   this.speak = "Meow Meow!";
+  }
+}
+```
