@@ -1,5 +1,5 @@
 # [Introduction To JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) 
-JavaScript is a lightweight, high-level, general-purpose programming language. Python is dynamically-typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and first-class functional programming. It's most well-known as a scripting language for Web pages.
+JavaScript is a lightweight, high-level, general-purpose programming language. JavaScript is dynamically-typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and first-class functional programming. It's most well-known as a scripting language for Web pages.
 
 <p align="center">
   <a href="https://www.geekboots.com/story/importance-of-javascript-in-web-development" target="_blank" cursor="pointer"><img height="250px" width="auto" src="https://sujeitoprogramador.com/wp-content/uploads/2019/08/jsjsjs.png"></a>
@@ -18,10 +18,10 @@ An example of a syntax rule for programming is the assignment statement:
 console.log(expression) // it prints in the console saying the expression
  ```
 ### Semantics
-JavaScript uses emphasizes the meaning of a program, which uses dynamic semantics means that its variable is a dynamic object and we don’t have to specify its data type while initializing the variable.
+JavaScript uses the meaning of a program, which uses dynamic semantics means that its variable is a dynamic object and we don’t have to specify its data type while initializing the variable.
 
 For example:
-1. The general form of a **WHILE** loop in python. For the semantics, it keeps on running inside the statement until the Boolean expression is False.
+1. The general form of a **WHILE** loop in JavaScript. For the semantics, it keeps on running inside the statement until the Boolean expression is False.
 ```javascript
 while(<boolean expression>){
   <statement>
@@ -29,7 +29,7 @@ while(<boolean expression>){
  ```
 **Note:** It is mainly used if we don’t know how often we should run this or until it has not met the Boolean expression.
  
-2. The general form of a **FOR** loop in python. For the semantics, it keeps running inside the statement until the Boolean expression is False.
+2. The general form of a **FOR** loop in JavaScript. For the semantics, it keeps running inside the statement until the Boolean expression is False.
 
 ```javascript
 for(let i=0;i<10;i++){
@@ -156,7 +156,7 @@ let nameList = ['James','Trish','Opel'];
 console.log(nameList); // prints ['James','Trish','Opel']
 ```
 ### Methods in Array
-Some methods in the array can be useful when accessing and manipulating the data easier than doing it manually. Some of them are length, push(), pop(), shift() etc..
+Some methods in the array can be useful when accessing and manipulating the data easier than doing it manually. Some of them are length, push(), pop(), shift(), etc..
 
 1. **length** - Length methods return the no of data in the list.
 ```javascript 
@@ -164,7 +164,7 @@ let nameList = ['James','Trish','Opel'];
 console.log(nameList.length); // prints 3
 ```
 
-2. **push()** - Add the data to the end of the list, and returns new length.
+2. **push()** - Add the data to the end of the list, and returns the new length.
 ```javascript 
 let num = [1,2,3,4]
 num.push(5)
@@ -178,7 +178,7 @@ console.log(list.pop()); // prints 'end'
 console.log(list); // prints ['front','middle']
 ``` 
 
-4. **shift()** - Removes the first element in the array, and return the removed data.
+4. **shift()** - Removes the first element in the array, and returns the removed data.
 ```javascript 
 let list = [5,4,3,2,1];
 console.log(list.shift()); // prints 5
@@ -256,7 +256,7 @@ The **this** keyword is used to represent an instance of the given class which m
 Inheritance allows us to define a class that inherits all the methods and properties from another class.
 <br/>
 <br/>
-**Parent class** is the class being inherited from, also called base class.
+**Parent class** is the class being inherited from, also called a base class.
 <br/>
 **Child class** is the class that inherits from another class, also called derived class.
 
@@ -306,7 +306,7 @@ class Dog extends Animal:
 Unit testing is a method for testing software that looks at the smallest testable pieces of code, called units, which are tested for correct operation. By doing testing, we can verify that each part of the code, including helper functions that may not be exposed to the user, works correctly and as intended. 
 <br/>
 <br/>
-The **expect** function gives us to validate the function work properly or not. There are different things to evaluate the result and expected, such as **toBe**, **toBeFalsy**, or **toEqual**. 
+The **expect** function gives us to validate whether the function work properly or not. There are different things to evaluate the result and expected, such as **toBe**, **toBeFalsy**, or **toEqual**. 
 
 ### Setting Up
 Before we test the program, we have to start downloading the module Jest using the Node application.
@@ -334,5 +334,31 @@ test("adding",()=>{
 // console test passed
 ```
 
+# [Handling Files](https://geekflare.com/handling-files-in-javascript/)
+### About
+To handle different types of files, it has different sets of rules and syntax. This file handling helps to create, read, write, update, and delete.
+<br/>
+<br/>
+**Note:** we have to access the files from the system through a NodeJS module called **fs (file system)** for file handling.
 
+### Opening a file
+The method **fs.open()** will take two arguments file path and file mode.
+<br/> 
+The file **path** is the location where the file is located on. 
+<br/>
+The argument **mode** is used to open the file in different modes like reading, writing, and appending.
 
+There are different modes to open a file in JavaScript<br/>
+1. **r** - Open a file for reading. (default if not specified)
+2. **w** - Open a file for writing. Creates a new file if it does not exist or overrides if the file exists 
+3. **a**	- Open a file for appending at the end of the file without truncating it. Creates a new file if it does not exist.
+4. **+**	- Open a file for updating (reading and writing)
+
+The syntax for opening the file is that we have to import fs from the NodeJS module.
+```javascript
+const fs = require("fs");
+fs.open("file.txt","w",(err,file)=>{
+  if(err) throw err;
+  console.log(file);
+})
+```
