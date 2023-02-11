@@ -250,6 +250,13 @@ Inheritance allows us to define a class that inherits all the methods and proper
 <br/>
 **Child class** is the class that inherits from another class, also called derived class.
 
+#### Syntax
+```javascript
+class childClass extends ParentClass{
+  <body>
+}
+```
+
 #### Parent Class
 Any class can be a parent class, so the syntax is the same as creating any other class:
 ```javascript
@@ -262,14 +269,6 @@ class Animal{
 ```
 #### Child Class
 To create a class that inherits the functionality from another class, just write the **extends** keyword for the child class.
-
-#### syntax
-```javascript
-class childClass extends ParentClass{
-  <body>
-}
-```
-
 
 ```javascript
 // Dog Class
@@ -288,3 +287,4 @@ class Dog extends Animal:
   }
 }
 ```
+**Note:** By using the **super()** function, it can be used to call parent constructor, variables, methods, and also functions. We do not have to use the name of the parent element to call the methods, constructor, and variables, it will be automatically inherited from the parent class.
