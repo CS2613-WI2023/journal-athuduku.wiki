@@ -327,7 +327,11 @@ Then, we have to install Jest module.
 
 #### Syntax
 ```javascript
+test("adding",()=>{
+  expect((1+2).toBe(5));
+})
 
+// console test passed
 ```
 
 
