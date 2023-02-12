@@ -197,6 +197,23 @@ console.log(list); // prints [1,2,3,4,5]
 let elements = [1,2,3];
 console.log(elements.slice(0,2)); // prints [1,2]
 ```
+# [Object Type](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs)
+This object can store collections of data with different data types using (key/value pair) object, but the key must be unique for each value. Its also called as Dictionary or HashMap in other programming languages. 
+
+### Steps for creating Dictionary in JavaScript
+Its object often called as dictionary in short so that it means that it can keep collections of data like dictionary but in the form of key/value paris. The following code is shown below for creating the dictionary.
+
+#### Creating new Object
+```javascript
+var dict = new Object();
+// or other way
+var dict = {};
+```
+#### Add element to the Object
+
+
+
+
 
 # [Classes and Objects](https://eloquentjavascript.net/06_object.html)
 JavaScript is an object-oriented programming language.
