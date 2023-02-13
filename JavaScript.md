@@ -435,7 +435,7 @@ JavaScript is mainly used for web and application development, as a tool for mak
 
 Some of the websites made using JavaScript are [<a href="https://www.lighthouselabs.ca/en/blog/10-popular-websites-built-using-javascript">source</a>]:
 <div align="center">
-  <img width="100px" height="100px" color="white" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/768px-Google_%22G%22_Logo.svg.png"/>
+<img width="100px" height="100px" color="white" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/768px-Google_%22G%22_Logo.svg.png"/>
 <img width="100px" height="100px" color="white" src="https://cdn-icons-png.flaticon.com/512/124/124010.png">
 <img width="110px" height="100px" color="white" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Twitter-logo.svg/2491px-Twitter-logo.svg.png">
 <img width="100px" height="100px" color="white" src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
@@ -459,8 +459,8 @@ JavaScript has both advantages and disadvantages when building software applicat
 Some of the pros and cons are:
 | Advantages  | Disadvantages |
 | ------------- | ------------- |
-|  **Simple** - The structuring is easy for understanding. Additionally, it is very doable to implement and produce web applications using JS. | **Debug** - Although some HTML editors allow for debugging, it is never shown in the browser while rendering, and is quite complex to identify some errors.  |
-| **Fast speed:** JavaScript is executed on the client side that’s why it is very fast.  | **stop Render:** One error in JavaScript code can stop the whole website to render.  |
+|  **Simple:** The structuring is easy for understanding. Additionally, it is very doable to implement and produce web applications using JS. | **Debug:** Although some HTML editors allow for debugging, it is never shown in the browser while rendering, and is quite complex to identify some errors.  |
+| **Fast speed:** JavaScript is executed on the client side that’s why it is very fast.  | **Stop Render:** One error in JavaScript code can stop the whole website to render.  |
 | **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance, and it does not support multiple inheritances. |
 
 # Conclusion
