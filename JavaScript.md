@@ -461,7 +461,7 @@ Some of the pros and cons are:
 | ------------- | ------------- |
 |  **Simple:** The structuring is easy for understanding. Additionally, it is very doable to implement and produce web applications using JS. | **Debug:** Although some HTML editors allow for debugging, it is never shown in the browser while rendering, and is quite complex to identify some errors.  |
 | **Fast speed:** JavaScript is executed on the client side that’s why it is very fast.  | **Stop Render:** One error in JavaScript code can stop the whole website to render.  |
-| **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance, and it does not support multiple inheritances. |
+| **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance, and it does not support multiple inheritances.|
 
 # Conclusion
 Therefore JavaScript is widely used by many developers as its easier in terms of writing code and has shorter syntax as compared to other object-oriented languages.
