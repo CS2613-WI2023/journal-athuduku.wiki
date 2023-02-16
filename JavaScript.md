@@ -1,5 +1,5 @@
 # [Introduction To JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) 
-JavaScript is a lightweight, high-level, general-purpose programming language. JavaScript is dynamically-typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and first-class functional programming. It's most well-known as a scripting language for Web pages.
+JavaScript is a lightweight, high-level, general-purpose programming language. JavaScript is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented, and first-class functional programming. It's most well-known as a scripting language for Web pages.
 
 <p align="center">
   <a href="https://www.geekboots.com/story/importance-of-javascript-in-web-development" target="_blank" cursor="pointer"><img height="250px" width="auto" src="https://sujeitoprogramador.com/wp-content/uploads/2019/08/jsjsjs.png"></a>
@@ -18,7 +18,7 @@ An example of a syntax rule for programming is the assignment statement:
 console.log(expression) // it prints in the console saying the expression
  ```
 ### Semantics
-JavaScript uses the meaning of a program, which uses dynamic semantics means that its variable is a dynamic object and we don’t have to specify its data type while initializing the variable.
+JavaScript uses the meaning of a program, which uses dynamic semantics means that its variable is a dynamic object. We don’t have to specify its data type while initializing the variable.
 
 For example:
 1. The general form of a **WHILE** loop in JavaScript. For the semantics, it keeps on running inside the statement until the Boolean expression is False.
@@ -39,9 +39,12 @@ for(let i=0;i<10;i++){
  **Note:** It is mainly used if we know how many times we should run this.
 
 # [Variables and Types](https://eloquentjavascript.net/01_values.html)
-Variables are containers for storing data (storing data values). It can be called anywhere inside the program to make transfer the data or access it.
+Variables are containers for storing data (storing data values). It can be called anywhere inside the program to transfer the data or access it.
 
 ### Declaring and Assigning Variable
+Like many other programming languages, JavaScript has variables. Variables can be thought of as named containers. You can place data into these containers and then refer to the data simply by naming the container. For more details about variable [[source](https://www.javatpoint.com/javascript-variable)].
+<br/>
+<br/>
 There are numerous ways to declare the variable in JavaScript, they are:
 1. **var**  - global scope and values can be reassigned
 2. **let**  - local scope and values can be reassigned
@@ -61,7 +64,9 @@ var z = 'James'
 ```
 
 ### Data Types
-
+To be able to operate on variables, it is important to know something about the type. The computer easily understands the type of data by using its data type. For more details about data types [[source](https://www.programiz.com/javascript/data-types)].
+<br/>
+<br/>
 There are different data types available in JavaScript such as:
 1. Text Type - **string**
 2. Numeric Types - **number**
@@ -118,7 +123,32 @@ A function can return data as a result.
 ### Creating a Function
 In JavaScript, a function is defined by the keyword **function**.
 It's also similar to the method in other programming languages.
+<br/>
+<br/>
+There are two types of functions:
+- Asynchronous function
+- Synchronous function
 
+#### Asynchronous function
+It's the function it returns **promises** once the task is completed. The promises must be captured to access the promise data. The keyword **async** is used to make the function asynchronous, and it says that the function will return a promise. For more details about the working process of Async programming [[source](https://trailhead.salesforce.com/content/learn/modules/asynchronous_apex/async_apex_introduction#:~:text=An%20asynchronous%20process%20is%20a,for%20the%20task%20to%20finish.)]. 
+
+```javascript
+async function func(){
+  return 1;
+}
+
+// to access it
+func().then((data)=>}{
+  console.log(data); // gets the data 1 from the function.
+})
+
+```
+
+
+#### Synchronous Function
+The synchronous function is that it runs in sequence order and more reliable in that it gets the data from the function for transferring a large amount of data. For more details about sync programming [[source](https://eloquentjavascript.net/03_functions.html)].
+<br/>
+<br/>
 There are three ways to define a function:
 
 1. Using the **function** keyword:
@@ -144,6 +174,41 @@ const first_function = () => {
 }
 first_function() // calling function
 ```
+
+# [Asynchronous Programming](https://javascript.info/async-await)
+The term **Asynchronous** is when two or more processes happening at the same time. The below image shows the working of Asynchronous programming. The main difference between Synchronous and Asynchronous programming is that
+- In **synchronous** programming, the tasks happen in order, the current task must be completed before moving to the next task which means the next task has to wait until the previous task gets finished.
+- In **asynchronous** programming tasks are executed in any order, and it will not wait for the current task to get completed, but goes to the next task. Every task starts its operations at the same time and completes the program with each task's promises.
+<p align="center"><img width="400px" src="https://www.baeldung.com/wp-content/uploads/sites/4/2020/07/sync.png"/></p>
+The async function declaration declares an async function where the await keyword is permitted within the function body. The async and await keywords enable asynchronous, promise-based behavior to be written in a cleaner style, avoiding the need to explicitly configure promise chains. For more details about the working process of Async programming read [<a href="https://trailhead.salesforce.com/content/learn/modules/asynchronous_apex/async_apex_introduction#:~:text=An%20asynchronous%20process%20is%20a,for%20the%20task%20to%20finish">source</a>].
+
+#### Promises
+The **Promise** object represents the eventual completion or not completions during the run time of the asynchronous process and its resulting value. For more information about promises read [[source](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)].
+<br/>
+<br/>
+A Promise is in one of these states:
+- Pending - The promise is not fulfilled nor rejected
+- Fulfilled - The promise is completed without any error.
+- Rejected - The promise is not completed and also it got an error.
+
+
+The **Promise** is created using the two keywords **resolve** and **reject**. 
+<br/>
+- **resolve**- if the job is finished successfully, with result value.
+- **reject(error)** — if an error has occurred, error is the error object. 
+- **setTimeOut()** - its a dealing method which delays the process with specified time.
+<br/>
+<br/>
+
+The syntax for creating a promise is the code given below.
+```javascript
+let promise = new Promise(function(resolve,reject)=>{
+  setTimeout(()=>resolve("done"),1000); // one it get finishes it return "done"
+})
+```
+To summarize, the executor should perform a job (usually something that takes time) and then call resolve or reject to change the state of the corresponding promise object.
+
+
 
 # [Arrays](https://www.w3schools.com/jsref/jsref_obj_array.asp)
 The array is used to store multiple items in a single variable.
@@ -198,21 +263,41 @@ let elements = [1,2,3];
 console.log(elements.slice(0,2)); // prints [1,2]
 ```
 # [Object Type](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs)
-This object can store collections of data with different data types using (key/value pair) object, but the key must be unique for each value. Its also called as Dictionary or HashMap in other programming languages. 
+This object can store collections of data with different data types using (key/value pair) objects. It's also called a Dictionary or HashMap in other programming languages. 
 
-### Steps for creating Dictionary in JavaScript
-Its object often called as dictionary in short so that it means that it can keep collections of data like dictionary but in the form of key/value paris. The following code is shown below for creating the dictionary.
+### Creating and accessing Dictionary
+Its object is often called a dictionary in short it means that it can keep collections of data like a dictionary but in the form of key/value pairs. The following code is shown below for creating the dictionary.
 
 #### Creating new Object
+To create an object we can use **Object** class or by using the symbol **{ }**, by using this method creates an empty object with no data.
 ```javascript
 var dict = new Object();
-// or other way
+// or another way
 var dict = {};
 ```
 #### Add element to the Object
+In objects, it must have the key to store data, and that key must be unique for each data otherwise it will be getting replaced with the new data. We can start adding items to the dictionary with its key. The following code is shown below for adding the element to the dictionary.
+```javascript
+const car = {};
+car['Company'] = 'Toyota';
+car['Model'] = 'Highlander';
+car['Year'] = 2020;
 
+console.log(car);
+// output: { Company: 1, Model: 'Highlander', Year: 2020 }
+````
+#### Accessing Object Properties
+In order to access the data from the dictionary we can, we should use the key to get the data from that key location. There are two way to access it such as:
+1. Using the **dot operator**.
+```javascript
+objectName.keyName
+```
+2. Using the **array conventions**.
+```javascript
+objectName['key']
+```
 
-
+These objects are so helpful when the data has a list of items with different data types. And, this is used to render the websites, and also its data is easily changeable by locating its key name.
 
 
 # [Classes and Objects](https://eloquentjavascript.net/06_object.html)
@@ -362,7 +447,7 @@ To handle different types of files, it has different sets of rules and syntax. T
 ### Opening a file
 The method **fs.open()** will take two arguments file path and file mode.
 <br/> 
-The file **path** is the location where the file is located on. 
+The file **path** is where the file is located. 
 <br/>
 The argument **mode** is used to open the file in different modes like reading, writing, and appending.
 
@@ -372,7 +457,7 @@ There are different modes to open a file in JavaScript<br/>
 3. **a**	- Open a file for appending at the end of the file without truncating it. Creates a new file if it does not exist.
 4. **+**	- Open a file for updating (reading and writing)
 
-The syntax for opening the file is that we have to import fs from the NodeJS module.
+The syntax for opening the file is that we must import fs from the NodeJS module.
 ```javascript
 const fs = require("fs");
 fs.open("file.txt","w",(err,file)=>{
@@ -411,9 +496,9 @@ fs.readFile("file.txt",(err,data)=>{
 ```
 
 ### Closing File
-When we are done performing operations on the file, we need to properly close the file.
+When we are done performing operations on the file, we need to close the file properly.
 <br/>
-Closing a file will free up the resources that were tied to the file. It is done using the **fs.close()** method in JavaScript. For example,
+Closing a file will free up the resources by exiting away from the file. It is done using the **fs.close()** method in JavaScript. For example,
 ```javascript
 # open a file
 const fs = require("fs");
@@ -426,7 +511,7 @@ fs.close(opened,(err)=>{
 })
 ```
 
-# [Applications of JavaScript programming](https://www.bairesdev.com/javascript/common-uses/)
+# [Applications of JavaScript programming] (https://www.bairesdev.com/javascript/common-uses/)
 JavaScript is mainly used for web and application development, as a tool for making web pages interactive for the user. Some of the applications of using this language are that
 1. Web development
 2. Mobile Applications
@@ -457,11 +542,11 @@ JavaScript has both advantages and disadvantages when building software applicat
 <br/>
 <br/>
 Some of the pros and cons are:
-| Advantages  | Disadvantages |
+| Advantages | Disadvantages |
 | ------------- | ------------- |
 |  **Simple:** The structuring is easy for understanding. Additionally, it is very doable to implement and produce web applications using JS. | **Debug:** Although some HTML editors allow for debugging, it is never shown in the browser while rendering, and is quite complex to identify some errors.  |
 | **Fast speed:** JavaScript is executed on the client side that’s why it is very fast.  | **Stop Render:** One error in JavaScript code can stop the whole website to render.  |
-| **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance, and it does not support multiple inheritances.|
+| **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance and does not support multiple inheritances.|
 
 # Conclusion
 Therefore JavaScript is widely used by many developers as its easier in terms of writing code and has shorter syntax as compared to other object-oriented languages.
