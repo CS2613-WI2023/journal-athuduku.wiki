@@ -1,9 +1,17 @@
 # [Introduction To Racket](https://en.wikipedia.org/wiki/Racket_(programming_language)) 
-Racket is a modern functional programming language, which emphasizes the definition of function to use. It supports multiple programming paradigms, including structured, object-oriented, logic, and first-class functional programming. Its family is **Lisp** or **Scheme**, an acronym for list processing, is a function language for manipulating data strings. 
+Racket is a modern functional programming language, which emphasizes the definition of the function to use. It supports multiple programming paradigms, including structured, object-oriented, logic, and first-class functional programming. Its family is **Lisp** or **Scheme**, an acronym for list processing, which is a functional language for manipulating data strings. 
 
 <p align="center">
   <img height="250px" width="auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Racket-logo.svg/1200px-Racket-logo.svg.png"></a>
 </p>
+
+# [Getting Started](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
+Racket is actually a family of languages, and we must specify DrRacket which one to use. Use the Choose Language menu item in the Languages menu to bring up the language-choice dialog, and click the first radio button, labelled "The Racket Language". This will put the following line into the top of the Definitions window:
+
+> #lang racket
+
+DrRacket will remember your choice. The above line should remain the first line of the Racket programs you write while working with this document. I will not include it in subsequent examples.
+
 
 # [Syntax and Semantics](https://learnxinyminutes.com/docs/racket/)
 
@@ -38,21 +46,21 @@ For example:
 (for ([i 10])
   (printf "i=~a\n" i))
  ```
- **Note:** It is mainly used if we know how many times we should run this.
+ **Note:** It is mainly used if we know how often we should run this.
 
 # [Variables and Types](https://learnxinyminutes.com/docs/racket/)
-Variables are containers for storing data (storing data values). It can be called anywhere inside the program to transfer the data or access it.
+Variables are containers for storing data (storing data values). It can be called anywhere inside the program to transfer or access the data.
 
 ### Declaring and Assigning Variable
 Like many other programming languages, Racket has variables. Variables can be thought of as named containers. You can place data into these containers and then refer to the data simply by naming the container, but a variable name can use any character except: ()[]{}",'`;#|\. <br/>For more details about variables refer [[source](https://learnxinyminutes.com/docs/racket/)].
 <br/>
 <br/>
-The ways to declare the variable in Racket is using a keyword called **define**.
+The ways to declare the variable in Racket is by using a keyword called **define**.
 
 Variables hold values. In JavaScript, variables do not require forward declaration; you only need to provide a variable name and assign it some value.
 
 ```racket
-;; the var variable assigned with a value 5
+;; the var variable assigned with a value of 5
 (define var 10) 
 ```
 
@@ -67,7 +75,7 @@ There are some built-in data types available in Racket such as:
 4. **Lists**
 5. **Symbol**
 
-The syntax of each built-in data types is shown below:
+The syntax of each built-in data type is shown below:
 ```racket
 ;; 1. Strings
 >>> (define str "This is a string")
@@ -88,8 +96,8 @@ this is a string
 
 ;; 4. Pairs and Lists
 
-;; Pair - The ' and . is represents the pair it 
-;; has only two element on each cons.
+;; Pair - The ' and . represent the pair it 
+;; has only two elements on each cons.
 >>> (cons 1 2)
 '(1 . 2)
 >>> (cons (cons 1 2) 3)
@@ -146,8 +154,8 @@ A lambda expres­sion can also be bound (assigned) to an iden­ti­fier. The two
 ;; returns 4
 ```
 
-# [Conditionals and Logical Operators]
-The and form calculates the logical “and” of 0 or more boolean expressions: (and <test1> <test2> ...) returns #t just when all of the tests evaluate to true, and #f otherwise. The or form is similar to and, except it evaluates logical “or”: (or <test1> <test2> ...) returns #t if 1, or more, of the tests evaluate to true, and #f otherwise.
+# [Conditionals and Logical Operators](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Conditional_expressions%29)
+The **and** form calculates the logical “and” of 0 or more boolean expressions: (and <test1> <test2> ...) returns #t just when all of the tests evaluate to true, and #f otherwise. The **or** form is similar to and, except it considers logical “or”: (or <test1> <test2> ...) returns #t if 1, or more, of the tests, evaluate to true, and #f otherwise.
 
 For example:
 ```racket
@@ -169,7 +177,7 @@ Conditionals are used to make decisions in programs. The **if** form is like an 
 <cond> is an expression that evaluates to #t (true) or #f (false). If <cond> is #t, then <true-result> is evaluated; otherwise, <false-result> is evaluated.
 
 ### Conditional Form (cond)
-The most general conditional form we will look at is cond. A cond form is similar to if-else-if structures in other languages. The only thing is difference it that each conditions result is placed inside list form and overall it has the keyword **cond** to evaluate specific list conditions. For example:
+The most general conditional form we will look at is cond. A cond form is similar to if-else-if structures in other languages. The only thing that is different is that each condition result is placed inside the list form and overall it has the keyword **cond** to evaluate specific list conditions. For example:
 
 ```racket
 (define (sign n)
@@ -182,15 +190,15 @@ The most general conditional form we will look at is cond. A cond form is simila
 ```
 
 # [Pairs and Lists](https://learnxinyminutes.com/docs/racket/)
-In Racket the lists are linked list data structure where at the end of the list it has to be null or '() to know its the end. For more information about list and pair read [[source](https://learnxinyminutes.com/docs/racket/)].
+In Racket the lists are linked to list data structures where at the end of the list it has to be null or '() to know its the end. For more information about list and pair read [[source](https://learnxinyminutes.com/docs/racket/)].
 <br/>
 
 ### Pairs
-A pairs is the combination of exactly two values. The first element is accessed using **car** and the second element is accessed by **cdr**. Pairs are not mutable.
+A pair is the combination of exactly two values. The first element is accessed using **car** and the second element is accessed by **cdr**. Pairs are not mutable.
 
 ```racket
-;; Pair - The ' and . is represents the pair it 
-;; has only two element on each cons.
+;; Pair - The ' and . represent the pair it 
+;; has only two elements on each cons.
 >>> (cons 1 2)
 '(1 . 2)
 >>> (cons (cons 1 2) 3)
@@ -215,10 +223,10 @@ Racket has good built-in support for singly-linked lists and a list is recursive
 '(3 12 -1)
 ```
 
-# Recursion
-Recusrion is a term which refers to calling by itself. The Racket the function work based on the concept of recusrion whenever it has a list or collection of items to process, also with loops for traversing the items.
+# [Recursive Functions](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Recursion%29)
+Recursion is a term that refers to calling by itself. The Racket function work based on the concept of recursion whenever it has a list or collection of items to process, also with loops for traversing the items.
 
-For example finding a list length can be implemented using recursion like this:
+For example, finding a list length can be calculated using recursion like this:
 ```racket
 (define (len list)
   (cond
@@ -227,142 +235,126 @@ For example finding a list length can be implemented using recursion like this:
 (len '(1 2 3 4 5)) ;; returns 5
 ```
 
+Normally to achieve recursion has two cases:
+- Base case: It's the endpoint of the calling itself, always at the top of the function body.
+- Recursive case: It's the general case used to call its function itself, it's always at the end of the function body.
+
 # [Handling Files](https://www-old.cs.utah.edu/plt/popl16/doc/reference/file-ports.html)
-### About
-To handle different types of files, it has different sets of rules and syntax. This file handling helps to read, write and ports.
+To handle different types of files, it has different sets of rules and syntax. This file handling helps to open, read, write, and close files.
 
 ### Opening a file
-The method **fs.open()** will take two arguments file path and file mode.
-<br/> 
-The file **path** is where the file is located. 
-<br/>
-The argument **mode** is used to open the file in different modes like reading, writing, and appending.
-
-There are different modes to open a file in JavaScript<br/>
-1. **r** - Open a file for reading. (default if not specified)
-2. **w** - Open a file for writing. Creates a new file if it does not exist or overrides if the file exists 
-3. **a**	- Open a file for appending at the end of the file without truncating it. Creates a new file if it does not exist.
-4. **+**	- Open a file for updating (reading and writing)
-
-The syntax for opening the file is that we must import fs from the NodeJS module.
-```javascript
-const fs = require("fs");
-fs.openFile("file.txt","w",(err,file)=>{
-  if(err) throw err;
-  console.log(file);
-})
+The **open-input-file** will take one argument file path and its a function used for opening a file for **reading**:
+```racket
+(define open-read (open-input-file "fileName.txt"))
 ```
+Similarly, the **open-output-file** function is used to open a file for **writing**:
+```racket
+(define open-write (open-output-file "fileName.txt"))
+```
+If the file does not exist, **open-output-file** creates a new file. If it does exist, the file is truncated to zero length.
 
 ### Writing into the File
-The method **fs.writeFile()** for asynchronous and **fs.writeFileSync()** for synchronous, and are used to write the content to the file. If the file doesn't exist in the given path, then it will create a new one. 
-<br/>
-<br/>
-The syntax for writing the content to a file is that:
+After opening the file, we can write the data into the file using **write**, **display** or **newline**.
 
-#### Asynchronous File Writer
-```javascript
-const fs = require("fs");
-const data = "This data will be written into the file".
+1. **write** - The write function writes a Scheme object (symbol) to file directory.
+2. **display** - The display function writes string to the file directory.
+3. **newline** - The newline function writes a newline character to the file.
 
-fs.writeFile("file.txt",data,(err)=>{
-  if(err) throw err;
-  console.log("The data has been written!");
-})
-```
-#### Synchronous File Writer
-```javascript
-const fs = require("fs");
-const data = "This data will be written into the file".
+The syntax for all three functions are shown below:
 
-fs.writeFileSync("file.txt",data);
-```
+```racket
+;; the open-write is user defined function
+;; its code for that shown in open file
+;; section, open-write has the fileName in it
+
+;; write function
+(write obj open-write)
+
+;; display function
+(display "String Data" open-write)
+
+;; newline function
+(newline open-write)
+``` 
 
 ### Reading from the File
-The method **fs.readFile()** for asynchronous and **fs.readFileSync()** is for synchronous, and both are used to read the content from a file. It will throw an error if the file doesn’t exist in the given path. 
-<br/>
-<br/>
-The syntax for reading the contents from a file is that:
+After opening the file, we can read the data from the file using **read**, **read-line** or **read-char**.
 
-#### Asynchronous File Reader
-```javascript
-const fs = require("fs");
+1. **read**- The read function reads one Scheme object (symbol) from the file (convert symbol->string if the data is string).
+2. **read-line** - The read-line function reads one line of text from the file.
+3. **read-char** - The read-char function reads one character at a time from the file.
 
-fs.readFile("file.txt",(err,data)=>{
-  if(err) throw err;
-  console.log(data.toString());
-})
-```
+The syntax for all three functions are shown below:
 
-#### Synchronous File Writer
-```javascript
-const fs = require("fs");
+```racket
+;; the open-read is user defined function
+;; its code for that shown in open file
+;; section, open-read has the fileName in it
 
-const data = fs.readFileSync("file.txt","utf8");
-```
+;; read function
+;; the obj store objects from file
+(define obj (read open-read))
+
+;; read-line function
+(define line (read-line open-read))
+
+;; newline function
+(newline char (read-char open-read))
+``` 
 
 ### Closing File
-When we are done performing operations on the file, we need to close the file properly.
-<br/>
-Closing a file will free up the resources by exiting away from the file. It is done using the **fs.close()** method in JavaScript. For example,
-```javascript
-# open a file
-const fs = require("fs");
-
-let opened = fs.openSync("file.txt");
-
-fs.close(opened,(err)=>{
-  if(err){ console.log(err); }
-  else { console.log("file has been closed"); }
-})
+When you are finished reading from or writing to a file, you should close the file using the **close-input-port** or **close-output-port** function for free up system memory, respectively:
+```racket
+(close-input-port open-read)
+(close-output-port open-write)
 ```
 
-# [Applications of JavaScript programming](https://www.bairesdev.com/javascript/common-uses/)
-JavaScript is mainly used for web and application development, as a tool for making web pages interactive for the user. Some of the applications of using this language are that
+### Example
+Here's the code for both read from a file and writing into another file:
+```racket
+(define open-read-file1 (open-input-file "fileName1.txt"))
+(define open-write-file2 (open-output-file "fileName2.txt"))
+
+(let loop()
+  (let ((line (read-line open-read-file1)))
+    (when line
+      (displayln line open-write-file2)
+      (loop))))
+
+(close-input-port open-read-file1)
+(close-output-port open-write-file2)
+```
+
+# [Applications of Racket programming](https://www.bairesdev.com/javascript/common-uses/)
+Racket is a general-purpose, multi-paradigm programming language that is widely used in industry, academia, and research. Here are some applications of Racket:
 1. Web development
-2. Mobile Applications
-3. Game development
-4. Web servers
-And, for more information reading the application of Vanilla JS refer [[source](https://www.bairesdev.com/javascript/common-uses/)]
+2. Game development
+3. Education
 <br/>
-Some of the most popular websites made using JavaScript are [<a href="https://www.lighthouselabs.ca/en/blog/10-popular-websites-built-using-javascript">source</a>]:
+Some of the most popular software or websites made using Scheme language are:
+- Hacker News Website
+- Red-lang Programming language
+- Greg Hendershott Website
+- Rosettacode
 
-<div align="center">
-<br/>
-<img width="100px" height="100px" color="white" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/768px-Google_%22G%22_Logo.svg.png"/>
-<img width="100px" height="100px" color="white" src="https://cdn-icons-png.flaticon.com/512/124/124010.png">
-<img width="110px" height="100px" color="white" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Twitter-logo.svg/2491px-Twitter-logo.svg.png">
-<img width="100px" height="100px" color="white" src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
-</div>
-
-# [Frameworks in JavaScript](https://hackr.io/blog/best-javascript-frameworks)
-The JS frameworks are collections of JavaScript code libraries that are pre-written JS code to use for routine programming tasks and frameworks for building up software products.
-<br/>
-<br/>
-Some JavaScript frameworks are:
-1. Angular JS
-2. React JS
-3. Vue JS
-4. Next JS
-5. JQuery
-
-# [Pros and Cons of Using JavaScript](https://www.tutorialspoint.com/advantages-and-disadvantages-of-javascript)
-JavaScript has both advantages and disadvantages when building software applications. But it has greater advantages and also has many frameworks to make web development easier as compared to the regular process.
+# [Pros and Cons of Using JavaScript](https://syndicode.com/blog/pros-and-cons-of-functional-programming/)
+Racket has both advantages and disadvantages when building software applications. But it has greater advantages and also has many frameworks to make web development in term of backend development.
 <br/>
 <br/>
 Some of the pros and cons are:
 | Advantages | Disadvantages |
 | ------------- | ------------- |
-|  **Simple:** The structuring is easy for understanding. Additionally, it is very doable to implement and produce web applications using JS. | **Debug:** Although some HTML editors allow for debugging, it is never shown in the browser while rendering, and is quite complex to identify some errors.  |
-| **Fast speed:** JavaScript is executed on the client side that’s why it is very fast.  | **Stop Render:** One error in JavaScript code can stop the whole website to render.  |
-| **Popularity:** JavaScript is a very popular web language because it is used everywhere on the web.  | **No Multiple Inheritance:** JavaScript only supports single inheritance and does not support multiple inheritances.|
+|  **Expressive**: Racket is a very expressive programming language that allows developers to write concise and readable code. Its syntax is flexible and can be customized to suit different programming styles and preferences. | **Limited adoption**: Racket is not as widely used as some other programming languages, which means that it can be harder to find resources, tutorials, and libraries for some applications.  |
+| **Versatile**: Racket can be used for a wide variety of applications, including web development, game development, scientific computing, artificial intelligence, education, and more.  | **Learning curve**: Racket can have a steep learning curve for developers who are not familiar with Lisp or functional programming. Its syntax and programming paradigms may take some time to get used to. |
+| **Educational**: Racket is a popular language for teaching computer science and programming concepts. It has several tools and libraries that make it easy to teach fundamental concepts such as recursion, lambda calculus, and syntax analysis. |**Not good for front-end development**: Racket is not typically used for building front-end web applications, which may limit its usefulness for some developers.|
 <br/>
 <br/>
-For more information regarding the advantages and disadvantages of JS refer to <a href="https://www.tutorialspoint.com/advantages-and-disadvantages-of-javascript">[source].</a>
+For more information regarding the advantages and disadvantages of Racket refer to <a href="https://syndicode.com/blog/pros-and-cons-of-functional-programming/">[source].</a>
 
 # Conclusion
-Therefore JavaScript is widely used by many developers as its easier in terms of writing code and has shorter syntax as compared to other object-oriented languages.
+Therefore Racket is widely used by many developers as to have a base knowledge on Functional programming and the working of Scheme language.
 <br/>
 <br/>
 There are too many advantages such as:
-- Large developer community - JavaScript is the most used language in the world for web designing.
-- Extensive libraries - JavaScript offers a wide variety of libraries that can make programming easier.
+- Lisp family- Racket is based on Lisp programming language, which has a long history of being used for AI, ML, scientific computing and other application.
+- Extensive libraries - Racket offers a wide variety of libraries that can make programming easier.
