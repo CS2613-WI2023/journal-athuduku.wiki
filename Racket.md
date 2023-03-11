@@ -57,7 +57,7 @@ Like many other programming languages, Racket has variables. Variables can be th
 <br/>
 The ways to declare the variable in Racket is by using a keyword called **define**.
 
-Variables hold values. In JavaScript, variables do not require forward declaration; you only need to provide a variable name and assign it some value.
+Variables hold values. In Racket, variables do not require forward declaration; you only need to provide a variable name and assign it some value.
 
 ```racket
 ;; the var variable assigned with a value of 5
@@ -337,7 +337,7 @@ Some of the most popular software or websites made using Scheme language are:
 - Greg Hendershott Website
 - Rosettacode
 
-# [Pros and Cons of Using JavaScript](https://syndicode.com/blog/pros-and-cons-of-functional-programming/)
+# [Pros and Cons of Using Racket](https://syndicode.com/blog/pros-and-cons-of-functional-programming/)
 Racket has both advantages and disadvantages when building software applications. But it has greater advantages and also has many frameworks to make web development in term of backend development.
 <br/>
 <br/>
