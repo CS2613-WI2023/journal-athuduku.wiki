@@ -1,6 +1,7 @@
 # [Introduction To Racket](https://en.wikipedia.org/wiki/Racket_(programming_language)) 
 Racket is a modern functional programming language, which emphasizes the definition of the function to use. It supports multiple programming paradigms, including structured, object-oriented, logic, and first-class functional programming. Its family is **Lisp** or **Scheme**, an acronym for list processing, which is a functional language for manipulating data strings. 
 <br/>
+<br/>
 <p align="center">
   <img height="250px" width="auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Racket-logo.svg/1200px-Racket-logo.svg.png"></a>
 </p>
