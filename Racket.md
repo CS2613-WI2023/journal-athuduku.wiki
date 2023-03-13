@@ -359,3 +359,77 @@ Therefore Racket is widely used by many developers as to have a base knowledge o
 There are too many advantages such as:
 - Lisp family- Racket is based on Lisp programming language, which has a long history of being used for AI, ML, scientific computing and other application.
 - Extensive libraries - Racket offers a wide variety of libraries that can make programming easier.
+
+```racket
+#lang racket
+
+;; soruce: https://zoo.cs.yale.edu/classes/cs201/Spring_2021/lectures/racket.html
+
+;; reverse list
+(define (reverse-list list len)
+  (cond
+    [(= (- len 1) 0) (cons (list-ref list 0) '())]
+    [else (cons (list-ref list (- len 1)) (reverse-list list (- len 1)))]))
+
+(define (reverse list)
+  (reverse-list list (length list)))
+(reverse '(1 2 3 4 5 6))
+
+;; is an element member of list
+(define (is-member list target)
+  (cond
+    [(empty? list) #f]
+    [(= (first list) target) #t]
+    [else (is-member (rest list) target)]))
+
+(is-member '(1 2 3 4 5 6) 10)
+
+;; determine the length of the list
+(define (list-length list)
+  (cond
+    [(empty? list) 0]
+    [else (+ 1 (list-length (rest list)))]))
+(list-length '(1 2 3 4 5 6))
+
+;; convert string -> list of char
+(define (list-chars word count)
+  (cond
+    [(>= count (string-length word)) '()]
+    [else (cons (string-ref word count) (list-chars word (+ count 1)))]))
+(list-chars "James" 0)
+
+;; check whether the string is palindrome or not
+(define (is-palindrome word count1 count2)
+  (cond
+    [(<= (string-length word) 1) #f]
+    [(>= count1 (string-length word))]
+    [(< count2 0)]
+    [(= count1 count2)]
+    [(equal? (string-ref word count1) (string-ref word count2)) #t (is-palindrome word (+ count1 1) (- count2 1))]
+    [else #f]))
+(define word "12341")
+(is-palindrome word 0 (- (string-length word) 1))
+
+;; return the min value in the list
+(define (min-list list min)
+  (cond
+    [(empty? list) min]
+    [(< (first list) min) (min-list (rest list) (first list))]
+    [else (min-list (rest list) min)]))
+(min-list '(6 5 1 3 2 4) +inf.0)
+
+;; return the max value in the list
+(define (max-list list max)
+  (cond
+    [(empty? list) max]
+    [(> (first list) max) (max-list (rest list) (first list))]
+    [else (max-list (rest list) max)]))
+(max-list '(2 5 1 3 6 4) -inf.0)
+
+;; double the numbers in the list
+(define (double-list list)
+  (cond
+    [(empty? list) '()]
+    [else (cons (* (first list) 2) (double-list (rest list)))]))
+(double-list '(1 2 3 4 5))
+```
