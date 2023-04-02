@@ -82,8 +82,8 @@ There are different data types available in JavaScript such as:
 1. **Matrices** - Vectors and scalars are special cases.
 2. **Strings** - These are really vectors of characters in Matlab.
 3. **Numeric** Types - These are the Integer and floating-point data.
-3. **Structures** - Arrays with named fields that can contain data of varying types and sizes
 4. **Cell arrays** - Arrays that can contain data of varying types and sizes.
+5. **Dictionaries** - Map data with keys that index values.
 
 By default, MATLAB stores all numeric variables as double-precision floating-point values. Additional data types store text, integer or single-precision values, or a combination of related data in a single variable. For more information, see [Fundamental MATLAB Classes](https://www.mathworks.com/help/matlab/matlab_prog/fundamental-matlab-classes.html).
 
@@ -127,9 +127,146 @@ MATLAB also provides a variety of operators for working with matrices, such as +
 
 
 #### 2. Strings
-A string array is a container for pieces of text. String arrays provide a set of functions for working with text as data. You can create strings using double quotes, such as str = "Work on Matlab". To convert data to [string](https://www.mathworks.com/help/matlab/ref/string.html) arrays, use the string function.
+A string array is a container for pieces of text. String arrays provide a set of functions for working with text as data. You can create strings using double quotes, such as str = "Work on Matlab". Use the string function to convert data to [string](https://www.mathworks.com/help/matlab/ref/string.html) arrays.
+
+```matlab
+>>> str = Welcome to Matlab!";
+>>> display(str)
+str = 
+
+    "Welcome to Matlab!"
+
+% it returns 1 1 because in matrix it has only
+% one element so its 1 X 1
+>> size(str)
+ans =
+
+     1     1
+
+>> strlength(str)
+ans =
+
+     18
+
+```
+
+#### 3. Numeric
+**Numeric **classes in MATLAB include signed and unsigned integers, and single-precision and double-precision floating-point numbers. By default, MATLAB stores all numeric values as double-precision floating points. (You cannot change the default type and precision.)
+
+```matlab
+>>> x = 100;
+>>> class(x)
+ans =
+
+    'double'
+```
+
+#### 4. Cell Arrays
+A **cell array** is a data type with indexed data containers called cells, where each cell can contain any type of data. For instance,
+```matlab
+>>> arr = {100, "matlab", int8(20)};
+>> display(arr)
+
+arr =
+
+  1×3 cell array
+
+    {[100]}    {["matlab"]}    {[20]}
+```
+To access the contents of a cell, enclose indices in curly braces, such as c{1} to return 100 and c{3} to return 20. For more information, see [Access Data in Cell Array](https://www.mathworks.com/help/matlab/matlab_prog/access-data-in-a-cell-array.html).
+
+#### 4. Dictionary
+A **dictionary **is useful for the fast lookup of values in a larger set. A dictionary is a map that stores data as values, which can be accessed using corresponding unique keys. Each pair of keys and values is an entry.
+
+```matlab
+>>> wheels = [2 3 4];
+>>> names = ["Bicycle" "Tricycle" "Car"];
+>>> d = dictionary(names,wheels);
+>>> d
+d = 
+
+  dictionary (string ⟼ double) with 3 entries:
+
+    "Bicycle"  ⟼ 2
+    "Tricycle" ⟼ 3
+    "Car"      ⟼ 4
+```
+Access dictionary values by using the key as an index like a dictionary(key) which can return the value of that particular key.
+
+### List
+**Lists **in MATLAB are represented as vectors and can be created using the colon operator (:). They can be used to perform various operations such as indexing, slicing, and concatenation.
+```matlab
+% Example code to create and manipulate a list in MATLAB
+a = 1:10;        % Creates a list from 1 to 10
+b = a(3);        % Accesses the third element of the list
+c = a(2:5);      % Slices the list from the second to fifth element
+d = [a c];       % Concatenates two lists
+disp(d);
+
+% output
+1 2 3 4 5 6 7 8 9 10 2 3 4 5
+```
+
+### Functions
+Functions in MATLAB are blocks of code that perform a specific task and can be called by other code. They can be either built-in functions or user-defined functions.
+
+```matlab
+
+display(add(4, 2));
+
+function z = add(x,y)
+       z = x + y;
+end
+
+% output
+6
+```
 
 
+### Implicit vs Explicit Looping
+In MATLAB, looping can be performed either implicitly or explicitly. Implicit looping uses built-in functions to perform operations on arrays, while explicit looping uses for or while loops to iterate over arrays.
+<br/>
+<br/>
+Example Code:
+```matlab
+% Example code to demonstrate implicit and explicit looping in MATLAB
+a = [1 2 3; 4 5 6; 7 8 9];
+b = sum(a);             % Implicit looping using the sum function
+c = zeros(3, 3);
+for i = 1:3
+    for j = 1:3
+        c(i, j) = a(i, j) * 2;      % Explicit looping using for loops
+    end
+end
 
+disp(b);
+disp(c);
 
+% Output:
 
+12 15 18
+2 4 6
+8 10 12
+14 16 18
+```
+
+### Loading and Plotting the Data
+
+#### Loading Data
+MATLAB provides several functions for loading data into the workspace, such as load, importdata, csvread, and readtable. Here are some examples:
+
+```matlab
+Copy code
+% Load data from a .mat file
+load('data.mat');
+
+% Import data from a .txt file
+data = importdata('data.txt');
+
+% Read data from a .csv file
+data_table = readtable('data.csv');
+
+% Read data from a .csv file
+data_table = readtable('data.csv');
+data_csv = csvread('data.csv')
+```
