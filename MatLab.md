@@ -193,7 +193,7 @@ d =
 ```
 Access dictionary values by using the key as an index like a dictionary(key) which can return the value of that particular key.
 
-### List
+# List
 **Lists **in MATLAB are represented as vectors and can be created using the colon operator (:). They can be used to perform various operations such as indexing, slicing, and concatenation.
 ```matlab
 % Example code to create and manipulate a list in MATLAB
@@ -207,7 +207,7 @@ disp(d);
 1 2 3 4 5 6 7 8 9 10 2 3 4 5
 ```
 
-### Functions
+# Functions
 Functions in MATLAB are blocks of code that perform a specific task and can be called by other code. They can be either built-in functions or user-defined functions.
 
 ```matlab
@@ -223,7 +223,7 @@ end
 ```
 
 
-### Implicit vs Explicit Looping
+# Implicit vs Explicit Looping
 In MATLAB, looping can be performed either implicitly or explicitly. Implicit looping uses built-in functions to perform operations on arrays, while explicit looping uses for or while loops to iterate over arrays.
 <br/>
 <br/>
@@ -250,10 +250,10 @@ disp(c);
 14 16 18
 ```
 
-### Loading and Plotting the Data
+# Loading and Plotting the Data
 
-#### Loading Data
-MATLAB provides several functions for loading data into the workspace, such as load, importdata, csvread, and readtable. Here are some examples:
+### Loading Data
+MATLAB provides several functions for loading data into the workspace, such as **load**, **importdata**, **csvread**, and **readtable**. Here are some examples:
 
 ```matlab
 Copy code
@@ -270,3 +270,37 @@ data_table = readtable('data.csv');
 data_table = readtable('data.csv');
 data_csv = csvread('data.csv')
 ```
+
+### Plotting
+MATLAB provides a variety of functions for creating different types of plots, such as **plot**, **scatter**, **bar**, and more. Here are some examples:
+
+```matlab
+% Create a line plot
+xPlot = [1 2 3 4 5 6]
+yPlot = [4 2 1 6 3 5]
+plot(xPlot, yPlot);
+
+% Create a scatter plot
+xScatter = rand(100, 1);
+yScatter = rand(100, 1);
+scatter(xScatter , yScatter );
+
+% Create a bar chart
+xBar = [1 2 3 4 5];
+yBar = [10 7 4 6 8];
+bar(xBar , yBar );
+
+```
+
+Here is the output for the three graphs in order:
+<p>
+<img src = "https://user-images.githubusercontent.com/122243218/229336480-f4561219-3586-4668-bc6d-ec0e8a3fc5f2.png" width="400px" height="400px" margin="0 auto"/>
+<img src = "https://user-images.githubusercontent.com/122243218/229336569-34d9437b-d477-4491-92f6-acda324cfd39.png" width="400px" height="400px" margin="0 auto"/>
+<img src = "https://user-images.githubusercontent.com/122243218/229336629-7d964202-b1cb-4e1b-ad02-fb322fc1a07d.png" width="400px" height="400px" margin="0 auto"/>
+</p>
+
+
+# Conclusion
+MATLAB is a powerful tool for numerical computing, data analysis, and visualization. It provides a wide range of functions and tools for various tasks, from basic matrix operations to advanced machine learning. Understanding the concepts of syntax, semantics, variables, types, functions, structures, cell arrays, data types, data type conversion, and other related topics is essential for effective use of MATLAB. With practice and experimentation, MATLAB can be a valuable tool for researchers, engineers, and scientists.
+
+
