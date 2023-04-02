@@ -301,6 +301,4 @@ Here is the output for the three graphs in order:
 
 
 # Conclusion
-MATLAB is a powerful tool for numerical computing, data analysis, and visualization. It provides a wide range of functions and tools for various tasks, from basic matrix operations to advanced machine learning. Understanding the concepts of syntax, semantics, variables, types, functions, structures, cell arrays, data types, data type conversion, and other related topics is essential for effective use of MATLAB. With practice and experimentation, MATLAB can be a valuable tool for researchers, engineers, and scientists.
-
-
+MATLAB is a powerful tool for numerical computing, data analysis, and visualization. It provides a wide range of functions and tools for various tasks, from basic matrix operations to advanced machine learning. Understanding the concepts of syntax, semantics, variables, types, functions, structures, cell arrays, data types, data type conversion, and other related topics is essential for the effective use of MATLAB. With practice and experimentation, MATLAB can be a valuable tool for researchers, engineers, and scientists.
