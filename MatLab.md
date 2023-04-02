@@ -299,6 +299,5 @@ Here is the output for the three graphs in order:
 <img src = "https://user-images.githubusercontent.com/122243218/229336629-7d964202-b1cb-4e1b-ad02-fb322fc1a07d.png" width="400px" height="400px" margin="0 auto"/>
 </p>
 
-
 # Conclusion
 MATLAB is a powerful tool for numerical computing, data analysis, and visualization. It provides a wide range of functions and tools for various tasks, from basic matrix operations to advanced machine learning. Understanding the concepts of syntax, semantics, variables, types, functions, structures, cell arrays, data types, data type conversion, and other related topics is essential for the effective use of MATLAB. With practice and experimentation, MATLAB can be a valuable tool for researchers, engineers, and scientists.
