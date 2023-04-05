@@ -300,6 +300,43 @@ Here is the output for the three graphs in order:
 <img src = "https://user-images.githubusercontent.com/122243218/229336629-7d964202-b1cb-4e1b-ad02-fb322fc1a07d.png" width="400px" height="400px" margin="0 auto"/>
 </p>
 
+Some tips to make the graph look more professional is by adding some given below:
+- title
+- legend
+- xlabel
+- ylabel
+- color
+
+Here's the sample code which has these features to implement on a line graph and also two graphs in one figure.
+```matlab
+xQ = [1 2 3 4 5 6];
+yQ = power(xQ,2);
+
+xP = [1 2 3 4 5 6];
+yP = power(xP,3);
+
+title('Graph for quadratic and ploynomial function');
+
+% graph for quadratic
+% '-bs' represents that solid, blue, and squared
+plot(xQ,yQ,'-bs');
+hold on;
+
+%graph for polynomial
+% '-ks' represents that solid, black, and squared
+plot(xP,yP,'-ks');
+
+xlabel('x axis');
+ylabel('y axis');
+legend('Quadratic','Polynomial','Location','northeast');
+```
+
+<p align="center">
+<img src = "https://user-images.githubusercontent.com/122243218/230212734-d7389fcd-7ffd-48a6-b6ea-30ae93d574d1.png" width="400px" height="400px" margin="0 auto"/>
+</p>
+
+For more information regarding plotting the graph please refer the following [[souce]](https://www.mathworks.com/help/matlab/creating_plots/add-title-axis-labels-and-legend-to-graph.html).
+
 # [Pros and Cons of Using Matlab](https://www.javatpoint.com/advantages-and-disadvantages-of-matlab)
 Matlab has both advantages and disadvantages when building software applications. But it has greater advantages and many frameworks to make data analysis easier compared to the regular process.
 <br/>
