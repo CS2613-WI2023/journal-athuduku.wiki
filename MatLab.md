@@ -42,7 +42,7 @@ end
 <br/>
 To get knowledge more about Matlab syntax and semantics, please refer to the following introductory video below.
 <p align="center">
-  <a href="" target="_blank" cursor="pointer">
+  <a href="https://www.coursera.org/lecture/matlab/syntax-and-semantics-Cu11o" target="_blank" cursor="pointer">
   <img src="https://user-images.githubusercontent.com/122243218/230217907-a9b5a763-b761-46f1-9a74-cc7a86f60de8.png" width="500px" height="300px"/>
 </a>
 </p>
