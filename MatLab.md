@@ -8,7 +8,7 @@ MATLAB is **Multi-paradigm**. So, it can work with multiple types of programming
   <a href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMATLAB&psig=AOvVaw2hw7L1BJ-oVQTsvXvi1dMp&ust=1680489865554000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCMCUy92Wiv4CFQAAAAAdAAAAABAE" target="_blank" cursor="pointer"><img height="250px" width="auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/800px-Matlab_Logo.png"></a>
 </p>
 
-# [Syntax and Semantics](https://danielpuiatti.com/javascript-basics-syntax-semantics-and-best-practices/)
+# [Syntax and Semantics](https://www.coursera.org/lecture/matlab/syntax-and-semantics-Cu11o)
 
 ### Syntax
 The syntax of a programming language refers to the order in which different elements are combined to form valid expressions. The rules also define how MatLab code will be written and interpreted.
@@ -38,8 +38,17 @@ for index = values
 end
  ```
  **Note:** It is mainly used if we know how many times we should run this.
+<br/>
+<br/>
+To get knowledge more about Matlab syntax and semantics, please refer to the following introductory video below.
+<p align="center">
+  <a href="" target="_blank" cursor="pointer">
+  <img src="https://user-images.githubusercontent.com/122243218/230217907-a9b5a763-b761-46f1-9a74-cc7a86f60de8.png" width="500px" height="300px"/>
+</a>
+</p>
 
-# [Variables and Types](https://eloquentjavascript.net/01_values.html)
+
+# [Variables and Types](https://www.mathworks.com/help/simulink/ug/supported-variable-types.html)
 Variables are containers for storing data (storing data values). It can be called anywhere inside the program to transfer or access the data. In MATLAB, variables are used to store values and can be assigned different types such as scalar, vector, or matrix.
 
 ### Declaring and Assigning Variable 
@@ -78,7 +87,7 @@ Examples of invalid names are,
 To be able to operate on variables, it is important to know something about the type. The computer easily understands the type of data by using its data type.
 <br/>
 <br/>
-There are different data types available in JavaScript such as:
+There are different data types available in Matlab such as:
 1. **Matrices** - Vectors and scalars are special cases.
 2. **Strings** - These are really vectors of characters in Matlab.
 3. **Numeric** Types - These are the Integer and floating-point data.
@@ -175,7 +184,7 @@ arr =
 ```
 To access the contents of a cell, enclose indices in curly braces, such as c{1} to return 100 and c{3} to return 20. For more information, see [Access Data in Cell Array](https://www.mathworks.com/help/matlab/matlab_prog/access-data-in-a-cell-array.html).
 
-#### 4. Dictionary
+#### 5. Dictionary
 A **dictionary **is useful for the fast lookup of values in a larger set. A dictionary is a map that stores data as values, which can be accessed using corresponding unique keys. Each pair of keys and values is an entry.
 
 ```matlab
@@ -337,7 +346,7 @@ legend('Quadratic','Polynomial','Location','northeast');
 
 For more information regarding plotting the graph please refer the following [[souce]](https://www.mathworks.com/help/matlab/creating_plots/add-title-axis-labels-and-legend-to-graph.html).
 
-# [Pros and Cons of Using Matlab](https://www.javatpoint.com/advantages-and-disadvantages-of-matlab)
+# [Pros and Cons of Using Matlab](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-MATLAB.html)
 Matlab has both advantages and disadvantages when building software applications. But it has greater advantages and many frameworks to make data analysis easier compared to the regular process.
 <br/>
 <br/>
