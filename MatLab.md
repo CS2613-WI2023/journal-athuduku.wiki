@@ -193,7 +193,7 @@ d =
 ```
 Access dictionary values by using the key as an index like a dictionary(key) which can return the value of that particular key.
 
-# List
+# [List](https://www.mathworks.com/matlabcentral/answers/443995-how-to-create-a-list)
 **Lists **in MATLAB are represented as vectors and can be created using the colon operator (:). They can be used to perform various operations such as indexing, slicing, and concatenation.
 ```matlab
 % Example code to create and manipulate a list in MATLAB
@@ -206,8 +206,9 @@ disp(d);
 % output
 1 2 3 4 5 6 7 8 9 10 2 3 4 5
 ```
+For more information regarding the list in Matlab, please refer to the following <a href="https://www.mathworks.com/matlabcentral/answers/443995-how-to-create-a-list">[source].</a>
 
-# Functions
+# [Functions](https://www.mathworks.com/help/matlab/ref/function.html)
 Functions in MATLAB are blocks of code that perform a specific task and can be called by other code. They can be either built-in functions or user-defined functions.
 
 ```matlab
@@ -221,7 +222,7 @@ end
 % output
 6
 ```
-
+For more information regarding the functions in Matlab, please refer to the following <a href="https://www.mathworks.com/help/matlab/ref/function.html">[source].</a>
 
 # Implicit vs Explicit Looping
 In MATLAB, looping can be performed either implicitly or explicitly. Implicit looping uses built-in functions to perform operations on arrays, while explicit looping uses for or while loops to iterate over arrays.
@@ -250,7 +251,7 @@ disp(c);
 14 16 18
 ```
 
-# Loading and Plotting the Data
+# [Loading and Plotting the Data](https://www.tutorialspoint.com/matlab/matlab_plotting.htm)
 
 ### Loading Data
 MATLAB provides several functions for loading data into the workspace, such as **load**, **importdata**, **csvread**, and **readtable**. Here are some examples:
@@ -298,6 +299,20 @@ Here is the output for the three graphs in order:
 <img src = "https://user-images.githubusercontent.com/122243218/229336569-34d9437b-d477-4491-92f6-acda324cfd39.png" width="400px" height="400px" margin="0 auto"/>
 <img src = "https://user-images.githubusercontent.com/122243218/229336629-7d964202-b1cb-4e1b-ad02-fb322fc1a07d.png" width="400px" height="400px" margin="0 auto"/>
 </p>
+
+# [Pros and Cons of Using Matlab](https://www.javatpoint.com/advantages-and-disadvantages-of-matlab)
+Matlab has both advantages and disadvantages when building software applications. But it has greater advantages and many frameworks to make data analysis easier compared to the regular process.
+<br/>
+<br/>
+Some of the pros and cons are:
+| Advantages | Disadvantages |
+| ------------- | ------------- |
+|  It is easy to use due to its command line interface and file-oriented structure. | MATLAB is interpreted language and hence it takes more time to execute than other compiled languages such as C, C++.  |
+| Errors are easier to fix as it is interpreted language.  | It requires fast computer with sufficient amount of memory. This adds to the cost for individuals willing to use it for programming. |
+| Matrix operations are easier and quick to perform. MATLAB can handle and manipulate large data sets. Hence it is used to develop and code many of algorithms quickly.  | It is not free and hence users need to obtain licensed version from MathWorks, Inc. |
+<br/>
+<br/>
+For more information regarding the advantages and disadvantages of Matlab refer to <a href="https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-MATLAB.html">[source].</a>
 
 # Conclusion
 MATLAB is a powerful tool for numerical computing, data analysis, and visualization. It provides a wide range of functions and tools for various tasks, from basic matrix operations to advanced machine learning. Understanding the concepts of syntax, semantics, variables, types, functions, structures, cell arrays, data types, data type conversion, and other related topics is essential for the effective use of MATLAB. With practice and experimentation, MATLAB can be a valuable tool for researchers, engineers, and scientists.
